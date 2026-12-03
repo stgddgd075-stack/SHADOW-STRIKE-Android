@@ -1,0 +1,25 @@
+{
+  "name": "shadow-strike",
+  "displayName": "SHADOW STRIKE",
+  "version": "2.0.0",
+  "description": "SHADOW STRIKE V2 by Amirhossein Pahlavan",
+  "main": "index.js",
+  "scripts": {
+    "build": "cordova build android --release",
+    "build-debug": "cordova build android"
+  },
+  "author": "Amirhossein Pahlavan",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "cordova": "^12.0.0",
+    "cordova-android": "^13.0.0"
+  },
+  "cordova": {
+    "platforms": ["android"],
+    "plugins": {
+      "cordova-plugin-statusbar": {},
+      "cordova-plugin-splashscreen": {},
+      "cordova-plugin-device": {}
+    }
+  }
+}
